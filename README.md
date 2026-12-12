@@ -1,22 +1,2 @@
-## Hey, I'm btea
-
+Learn about me here on my website
 > https://btea.dev
----
-
-## Interests
-
-- linux & oss in general
-- self-hosting :)
-- AI/ML
-  
-
-## Currently Learning
-
-- cybersecurity
-- C (slowly transitioning from Python)
-- low-level computing
-
----
-
-## Contact(s)
-- contact@btea.dev
